@@ -1,0 +1,77 @@
+{
+    "scheme": "BNTYY 2026-27",
+    "trip_group": "2026-27",
+    "application_types": {
+        "individual": "Individual",
+        "couple": "Couple"
+    },
+    "valid_applicant_name": "Anita Das",
+    "required_individual_fields": {
+        "father_or_husband_name": "Ramesh Das",
+        "gender": "Female",
+        "date_of_birth": "1962-06-15",
+        "blood_group": "A+",
+        "rural_address": "123 Test Lane",
+        "district": "Angul",
+        "aadhaar_number": "999999990019",
+        "identity_proof_type": "Aadhaar card",
+        "mobile_number": "9000000001"
+    },
+    "sample_image": {
+        "name": "synthetic-test-image.png",
+        "mime_type": "image/png",
+        "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4//8/AAX+Av4N70a4AAAAAElFTkSuQmCC"
+    },
+    "previous_admin_submission": {
+        "mobile_number": "9004123700"
+    },
+    "registration_attendant": {
+        "name": "Rohan Das",
+        "father": "Ramesh Das",
+        "gender": "Male",
+        "blood_group": "B+",
+        "aadhaar_number": "999999990035",
+        "mobile_number": "9000000013",
+        "village": "Test Village",
+        "bank": "State Bank of India"
+    },
+    "individual_attendant_fields": {
+        "date_of_birth": "1955-06-15"
+    },
+    "invalid_applicant_ages": [
+        59,
+        76
+    ],
+    "attendant_age_boundaries": [
+        {
+            "age": 69,
+            "expected_visible": false,
+            "name": "Sunita Das",
+            "aadhaar_number": "999999990019",
+            "mobile_number": "9000000011",
+            "rural_address": "1 Test Lane"
+        },
+        {
+            "age": 70,
+            "expected_visible": true,
+            "name": "Anita Das",
+            "aadhaar_number": "999999990027",
+            "mobile_number": "9000000012",
+            "rural_address": "2 Test Lane"
+        },
+        {
+            "age": 71,
+            "expected_visible": true,
+            "name": "Mamita Das",
+            "aadhaar_number": "999999990035",
+            "mobile_number": "9000000013",
+            "rural_address": "3 Test Lane"
+        }
+    ],
+    "couple_test_spouse": {
+        "name": "Ramesh Das",
+        "gender": "Male",
+        "blood_group": "B+",
+        "aadhaar_number": "999999990027"
+    }
+}
